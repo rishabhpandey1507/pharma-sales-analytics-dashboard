@@ -21,8 +21,8 @@ def load_data() -> pd.DataFrame:
 df = load_data()
 
 st.title("💊 Pharma Sales Analytics Dashboard")
-st.caption("762 raw transactions → 735 validated records · "
-           "5 therapy areas · 4 regions · Jan–Oct 2026 (synthetic data)")
+st.caption("663 raw transactions → 641 validated records · "
+           "6 therapy areas · 5 regions · Jan–Oct 2026 (synthetic data)")
 st.sidebar.header("Filters")
 therapy = st.sidebar.multiselect(
     "Therapy area", sorted(df["therapy_area"].unique()),
