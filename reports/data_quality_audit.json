@@ -1,24 +1,26 @@
 {
-  "raw_rows": 762,
-  "duplicates_removed": 12,
-  "missing_values_found": 20,
-  "incomplete_rows_removed": 15,
-  "text_inconsistencies_fixed": 34,
-  "revenue_errors_reconciled": 11,
-  "validated_rows": 735,
+  "raw_rows": 663,
+  "duplicates_removed": 9,
+  "missing_values_found": 17,
+  "incomplete_rows_removed": 13,
+  "text_inconsistencies_fixed": 27,
+  "revenue_errors_reconciled": 8,
+  "validated_rows": 641,
   "therapy_areas": [
     "CNS",
     "Cardiology",
     "Diabetes",
     "Immunology",
-    "Oncology"
+    "Oncology",
+    "Rare Disease"
   ],
   "regions": [
+    "Central",
     "East",
     "North",
     "South",
     "West"
   ],
-  "total_revenue": 195272955.0,
-  "total_units": 30569
+  "total_revenue": 167062920.0,
+  "total_units": 22368
 }

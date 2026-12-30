@@ -1,11 +1,11 @@
 # Data Quality Audit
 
-- Raw rows: 762
-- Duplicates removed: 12
-- Missing values: 20 (15 rows dropped)
-- Text values standardised: 34
-- Revenue errors fixed: 11
-- Final clean rows: 735
+- Raw rows: 663
+- Duplicates removed: 9
+- Missing values: 17 (13 rows dropped)
+- Text values standardised: 27
+- Revenue errors fixed: 8
+- Final clean rows: 641
 
 Revenue formula used for checking:
 units_sold * unit_price * (1 - discount_pct/100)
