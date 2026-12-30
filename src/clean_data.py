@@ -25,7 +25,7 @@ def clean(df: pd.DataFrame):
             brands = {b.lower(): b for b in
                       ["OncoCare", "OncoShield", "ImmunoMax", "ImmunoPlus",
                        "CardioSafe", "CardioBeat", "DiabeControl",
-                       "GlucoBalance", "NeuroPlus", "NeuroCalm"]}
+                       "GlucoBalance", "NeuroPlus", "NeuroCalm", "RareCure"]}
             cleaned = df[col].astype(str).str.strip().str.lower().map(brands)
         if col == "therapy_area":
             cleaned = cleaned.replace({"Cns": "CNS"})  # acronym, not Title case
